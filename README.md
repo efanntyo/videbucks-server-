@@ -16,7 +16,7 @@ Planning and documentation only. This repository contained no published source c
 
 Proposed skill demonstration: Node.js, database design and REST services.
 
-See [working demos and project status](https://github.com/efanntyo/efanntyo/blob/main/docs/PROJECTS.md). For the related Gymflex demo API, see [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-).
+See [working demos and project status](https://github.com/efanntyo/efanntyo/blob/main/docs/PROJECTS.md).
 
 ## Contributing
 
